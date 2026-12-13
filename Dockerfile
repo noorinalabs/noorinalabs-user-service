@@ -23,7 +23,7 @@
 # carried openssl/libssl3t64 3.5.6-1~deb13u1, vulnerable to CVE-2026-45447 (HIGH),
 # which began tripping ghcr-publish's Trivy gate on every PR once disclosed
 # (us#157). This digest ships 3.5.6-1~deb13u2, the Debian backport that fixes it.
-FROM python:3.12-slim@sha256:a39549e211a16149edf74e5fdc9ef03a6767e46cd987c5048b6659b6c9904c94 AS base
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 AS base
 
 # `apt-get -y upgrade` closes the *within-tag* package-drift failure mode the
 # digest pin alone cannot: the pinned manifest freezes the tag, but its OS
